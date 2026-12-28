@@ -1,0 +1,13 @@
+{
+  "name": "my-cursor-is-a-cat-toy",
+  "version": "0.4.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "pages": "node tools/build.mjs https://diable97.github.io/cat-toy/ docs",
+    "sim": "node tools/sim.js 300",
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT"
+}
